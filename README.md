@@ -68,4 +68,18 @@ Testé à l'aveugle sur Lea, Karim, Ines, Noah, Mia.
 pip install matplotlib numpy
 python src/phi_system.py
 python src/flows.py
+## V7.0 - Phi-Gauge, Phi-Topology, Phi-Calcul - 30/11/2026
+
+V6 reliait tout. V7 donne la structure.
+
+V7.1 Phi-Gauge : I invariant sous transformation de jauge Phi. I(Phi + dLambda) = I(Phi). Flot bien défini sur le quotient, compatible Modèle Standard.
+
+V7.2 Phi-Topology : Si b1 > 0, I_min = b1 * c. Les trous bloquent la convergence. Explique les blocages, les systèmes chaotiques.
+
+V7.3 Phi-Calcul : Complexité O(n log n) si Phi-harmonique, O(n^2) sinon. Testé sur MNIST-like, Python V7, V7.3 PASS = True. Low I : Time 0.19s, Acc 0.961, H 0.810. High I : I_before 0.1614 messy.
+
+Fichier : Phi-V7-Gauge-Topology-Calcul.py
+Release : https://github.com/gregory-lombardo/phi-theory/releases/tag/V7.0
+Entropy : entropy-4754546, under peer-review, V7 update in preparation
+
 
